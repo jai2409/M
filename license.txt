@@ -1,0 +1,11 @@
+Model Information:
+* title:	Lord Hanuman
+* source:	https://sketchfab.com/3d-models/lord-hanuman-dbe8eabbe65d442e92a6e056c9bd41f8
+* author:	iRahulRajput (https://sketchfab.com/rt699448)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Lord Hanuman" (https://sketchfab.com/3d-models/lord-hanuman-dbe8eabbe65d442e92a6e056c9bd41f8) by iRahulRajput (https://sketchfab.com/rt699448) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
